@@ -1,6 +1,6 @@
 ﻿namespace LibreHardwareMonitor.KernelDriver.PawnIo;
 
-internal class LpcPort : ILpcPort, ILpcPortIo
+public class LpcPort : ILpcPort, ILpcPortIo
 {
     internal const string ModuleResourceName = $"{nameof(LibreHardwareMonitor)}.Resources.PawnIo.LpcIO.bin";
 

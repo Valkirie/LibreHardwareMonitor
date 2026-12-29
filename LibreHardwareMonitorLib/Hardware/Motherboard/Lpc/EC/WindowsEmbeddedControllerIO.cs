@@ -101,12 +101,12 @@ public class WindowsEmbeddedControllerIO : IEmbeddedControllerIO
         }
     }
 
-    private byte ReadByte(byte register)
+    public byte ReadByte(byte register)
     {
         return ReadLoop<byte>(register, ReadByteOp);
     }
 
-    private void WriteByte(byte register, byte value)
+    public void WriteByte(byte register, byte value)
     {
         WriteLoop(register, value, WriteByteOp);
     }
